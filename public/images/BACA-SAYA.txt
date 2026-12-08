@@ -1,0 +1,2 @@
+Taruh gambarmu di folder ini, lalu isi path-nya di src/images.js
+Contoh: file public/images/hero.jpg ditulis /images/hero.jpg
